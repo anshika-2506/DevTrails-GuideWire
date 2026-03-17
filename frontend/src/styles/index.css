@@ -1,0 +1,29 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  margin: 0;
+  font-family: "Manrope", sans-serif;
+  background:
+    radial-gradient(circle at top left, rgba(77, 238, 234, 0.12), transparent 30%),
+    radial-gradient(circle at top right, rgba(255, 122, 89, 0.14), transparent 30%),
+    #07111f;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+input[type="range"] {
+  accent-color: #4deeea;
+}
